@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strona Premium</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #0e0e10;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+    }
+
+    header h1 {
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #ccc;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #1f1f2e, #0e0e10);
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 56px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      opacity: 0.7;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      transform: scale(1.1);
+    }
+
+    .section {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .section h3 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .box {
+      padding: 25px;
+      border-radius: 15px;
+      background: rgba(255,255,255,0.05);
+      transition: 0.3s;
+    }
+
+    .box:hover {
+      transform: translateY(-8px);
+      background: rgba(255,255,255,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+    .credit {
+      margin-top: 5px;
+      opacity: 0.6;
+      font-size: 12px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Strona Premium</h1>
+    <nav>
+      <a href="#">Start</a>
+      <a href="#">Usługi</a>
+      <a href="#">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Minimalizm i Elegancja</h2>
+    <p>Nowoczesna strona zaprojektowana w stylu premium z wykorzystaniem ciemnego motywu i subtelnych efektów wizualnych.</p>
+    <button>Rozpocznij</button>
+  </section>
+
+  <section class="section">
+    <h3>Funkcje</h3>
+    <div class="grid">
+      <div class="box">
+        <h4>Szybkość</h4>
+        <p>Strona zoptymalizowana pod wydajność i płynność działania.</p>
+      </div>
+      <div class="box">
+        <h4>Responsywność</h4>
+        <p>Działa poprawnie na telefonach, tabletach i komputerach.</p>
+      </div>
+      <div class="box">
+        <h4>Nowoczesny UI</h4>
+        <p>Estetyczny wygląd z wykorzystaniem aktualnych trendów.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Strona Premium
+    <div class="credit">Tworzył: Kajetan Biegański</div>
+  </footer>
+
+</body>
+</html>
